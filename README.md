@@ -1,16 +1,31 @@
-## Hi there 👋
+# Shaikh Alfishan
 
-<!--
-**AlfishanShaikh/AlfishanShaikh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![Twitter: Shaikh Alifshna](https://img.shields.io/twitter/follow/byteHumi?style=social)](https://x.com/ShaikhAlfishan)
+[![Linkedin: Shaikh Alfishan](https://img.shields.io/badge/-NiladriHazra-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://linkedin.com/in/niladri-hazra-b573282a7)](https://www.linkedin.com/in/shaikh-alfishan/)
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build web and mobile applications with experience in full stack development. I'm also actively learning Gen AI to expand my skill set.
+
+## 📊 GitHub Stats
+
+<p align="center">
+<!--   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=niladrihazra&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/> -->
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=niladrihazra&theme=radical"/>
+</p>
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=niladrihazra&theme=radical&no-frame=false&no-bg=true&margin-w=4&row=1" />
+</div>
+
+## 📫 How to Reach Me
+
+- Twitter: [@ShaikhAlfishan](https://x.com/ShaikhAlfishan)
+- LinkedIn: [Shaikh Alfishan](https://www.linkedin.com/in/shaikh-alfishan/)
+- Portfolio: [Shaikh Alfishan](https://www.niladri.tech)
+
+---
+
+⭐️ From [NiladriHazra](https://github.com/AlfishanShaikh)
