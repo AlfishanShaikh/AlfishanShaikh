@@ -1,7 +1,7 @@
 # Shaikh Alfishan
 
-[![Twitter: Shaikh Alifshna](https://img.shields.io/twitter/follow/byteHumi?style=social)](https://x.com/ShaikhAlfishan)
-[![Linkedin: Shaikh Alfishan](https://img.shields.io/badge/-NiladriHazra-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://linkedin.com/in/niladri-hazra-b573282a7)](https://www.linkedin.com/in/shaikh-alfishan/)
+[![Twitter: Shaikh Alifshna](https://img.shields.io/twitter/follow/ShaikhAlfishan?style=social)](https://x.com/ShaikhAlfishan)
+[![Linkedin: Shaikh Alfishan](https://img.shields.io/badge/-ShaikhAfishan-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://linkedin.com/in/niladri-hazra-b573282a7)](https://www.linkedin.com/in/shaikh-alfishan/)
 
 ## 👨‍💻 About Me
 
