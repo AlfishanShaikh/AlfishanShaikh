@@ -10,8 +10,8 @@ Frontend Developer specializing in building high-performance, scalable web appli
 ## 📊 GitHub Stats
 
 <p align="center">
-<!--   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=niladrihazra&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/> -->
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=AlfishanShaikh&theme=radical"/>
+  <!-- <img width="48%" src="https://github-readme-stats.vercel.app/api?username=AlfishanShaikh&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/> -->
+  <img width="48%" src="https://github-readme-streak-stats-eight.vercel.app?user=AlfishanShaikh&theme=radical"/>
 </p>
 
 ## 🏆 GitHub Trophies
