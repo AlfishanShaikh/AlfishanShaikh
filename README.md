@@ -5,7 +5,7 @@
 
 ## 👨‍💻 About Me
 
-Frontend Developer specializing in building high-performance, scalable web applications with React.js, Next.js, and Node.js.
+Fullstack Developer specializing in building high-performance, scalable web applications with React.js, Next.js, and Node.js.
 
 ## 📊 GitHub Stats
 
